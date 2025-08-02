@@ -1,0 +1,38 @@
+body{
+    background: #4B0082;
+    color: white;
+}
+.AARAVATH{
+        
+    text-align: center;
+    background-color: black;
+}
+
+.menu{
+    background:#55358a;
+    width: 100%;
+    top: 0%;
+    padding: 1rem 0;
+
+}
+nav ul{
+display: flex;
+}
+nav ul li{
+    margin: 10rex;
+}
+section{
+    text-align: center;
+padding: 4rem ;
+height: 100vh;
+}
+#home{
+    padding-top: 6rem;
+    background: rgb(61, 20, 61);
+}
+#menu{
+    background-color: rgb(158, 58, 58);
+}
+#about{
+    background: rgb(57, 70, 31);
+}
